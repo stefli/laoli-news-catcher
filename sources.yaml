@@ -1,0 +1,774 @@
+# 公开信源清单（默认启用项均在 2026-11-27 Asia/Shanghai 用 HTTP 抓取验证，能解析出 RSS/Atom 条目）。
+# 打不开、返回 HTML、或没有官方 feed 的源不进入 sources.enabled，只写在 notes_disabled。
+# 修改后请在本地 git / 备份里留下变更说明，以便锁口径。
+
+meta:
+  timezone: Asia/Shanghai
+  us_timezone: America/New_York
+  default_window_hours: 24
+  timeout_seconds: 20
+  verified_on: "2026-11-27"
+  user_agent: "laoli-news-catcher/1.0 (+personal RSS reader)"
+
+sources:
+  # ----- 今日科技热点：聚合与科技媒体 -----
+  - id: techmeme
+    name: Techmeme
+    url: "https://www.techmeme.com/feed.xml"
+    type: rss
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+    notes: "聚合页，常放大已发报道；写报时标清原发媒体，勿把 Techmeme 出现时间当成事件发生时间。"
+
+  - id: the-verge-ai
+    name: The Verge AI
+    url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    type: atom
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+
+  - id: techcrunch
+    name: TechCrunch
+    url: "https://techcrunch.com/feed/"
+    type: rss
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+
+  - id: ars-ai
+    name: Ars Technica AI
+    url: "https://arstechnica.com/ai/feed/"
+    type: rss
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+
+  - id: ars-it
+    name: Ars Technica Information Technology
+    url: "https://arstechnica.com/information-technology/feed/"
+    type: rss
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+
+  - id: mittr-ai
+    name: MIT Technology Review AI
+    url: "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+    type: rss
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+
+  - id: cnbc-tech
+    name: CNBC Technology
+    url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910"
+    type: rss
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+
+  - id: nyt-tech
+    name: New York Times Technology
+    url: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+    type: rss
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+    notes: "可能有付费墙，写报时仍给原链，不要复述付费正文中未出现在摘要里的细节。"
+
+  - id: bbc-tech
+    name: BBC News Technology
+    url: "https://feeds.bbci.co.uk/news/technology/rss.xml"
+    type: rss
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+
+  - id: hacker-news
+    name: Hacker News
+    url: "https://news.ycombinator.com/rss"
+    type: rss
+    enabled: true
+    category: 今日科技热点
+    lang: en
+    official: true
+    notes: "官方 RSS。条目时间不总是很准；适合发现开源/讨论，不要把首页出现当成产品发版。"
+
+  # ----- 大厂动态：官方博客 -----
+  - id: openai-news
+    name: OpenAI News
+    url: "https://openai.com/news/rss.xml"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: google-ai-blog
+    name: Google Blog Innovation and AI
+    url: "https://blog.google/innovation-and-ai/rss/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: google-gemini
+    name: Google Gemini Blog
+    url: "https://blog.google/products/gemini/rss/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+    notes: "会重定向到 products-and-platforms 路径，内容可读。"
+
+  - id: deepmind-blog
+    name: Google DeepMind Blog
+    url: "https://deepmind.google/blog/rss.xml"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: google-developers
+    name: Google Developers Blog
+    url: "https://developers.googleblog.com/feeds/posts/default"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: meta-news
+    name: Meta Newsroom
+    url: "https://about.fb.com/news/feed/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: meta-engineering
+    name: Meta Engineering
+    url: "https://engineering.fb.com/feed/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: nvidia-blog
+    name: NVIDIA Blog
+    url: "https://blogs.nvidia.com/feed/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: nvidia-news
+    name: NVIDIA Newsroom
+    url: "https://nvidianews.nvidia.com/releases.xml"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: nvidia-developer
+    name: NVIDIA Developer Blog
+    url: "https://developer.nvidia.com/blog/feed"
+    type: atom
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: microsoft-blog
+    name: Microsoft Blog
+    url: "https://blogs.microsoft.com/feed/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: azure-blog
+    name: Azure Blog
+    url: "https://azure.microsoft.com/en-us/blog/feed/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: microsoft-research
+    name: Microsoft Research Blog
+    url: "https://www.microsoft.com/en-us/research/blog/feed/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: windows-blog
+    name: Windows Blog
+    url: "https://blogs.windows.com/feed/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: apple-newsroom
+    name: Apple Newsroom
+    url: "https://www.apple.com/newsroom/rss-feed.rss"
+    type: atom
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+    notes: "常有体育/娱乐合作稿，写报时只抬科技/AI/硬件相关。"
+
+  - id: aws-ml
+    name: AWS Machine Learning Blog
+    url: "https://aws.amazon.com/blogs/machine-learning/feed/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: cloudflare-blog
+    name: Cloudflare Blog
+    url: "https://blog.cloudflare.com/rss/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: github-blog
+    name: GitHub Blog
+    url: "https://github.blog/feed/"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+
+  - id: qwen-blog
+    name: Qwen Blog
+    url: "https://qwenlm.github.io/blog/index.xml"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: zh
+    official: true
+    notes: "阿里通义/Qwen 官方 Pages 博客。阿里云官网博客 RSS 在验证时不可用。"
+
+  - id: alibaba-cloud-medium
+    name: Alibaba Cloud Medium
+    url: "https://alibaba-cloud.medium.com/feed"
+    type: rss
+    enabled: true
+    category: 大厂动态
+    lang: en
+    official: true
+    notes: "阿里云官方 Medium 栏目。alibabacloud.com/blog/feed 验证时返回 404 HTML，故用此源。"
+
+  # ----- 新开源项目：GitHub Releases Atom（官方） -----
+  - id: gh-llama-cpp
+    name: "GitHub Releases: llama.cpp"
+    url: "https://github.com/ggml-org/llama.cpp/releases.atom"
+    type: atom
+    enabled: true
+    category: 新开源项目
+    lang: en
+    official: true
+
+  - id: gh-transformers
+    name: "GitHub Releases: huggingface/transformers"
+    url: "https://github.com/huggingface/transformers/releases.atom"
+    type: atom
+    enabled: true
+    category: 新开源项目
+    lang: en
+    official: true
+
+  - id: gh-claude-code
+    name: "GitHub Releases: anthropics/claude-code"
+    url: "https://github.com/anthropics/claude-code/releases.atom"
+    type: atom
+    enabled: true
+    category: 新开源项目
+    lang: en
+    official: true
+    notes: "这是发版雷达，不是授权第一人称「我跑通了 Claude Code」。"
+
+  - id: gh-openai-codex
+    name: "GitHub Releases: openai/codex"
+    url: "https://github.com/openai/codex/releases.atom"
+    type: atom
+    enabled: true
+    category: 新开源项目
+    lang: en
+    official: true
+
+  - id: gh-llama-models
+    name: "GitHub Releases: meta-llama/llama-models"
+    url: "https://github.com/meta-llama/llama-models/releases.atom"
+    type: atom
+    enabled: true
+    category: 新开源项目
+    lang: en
+    official: true
+
+  - id: gh-gemini-cli
+    name: "GitHub Releases: google-gemini/gemini-cli"
+    url: "https://github.com/google-gemini/gemini-cli/releases.atom"
+    type: atom
+    enabled: true
+    category: 新开源项目
+    lang: en
+    official: true
+
+  - id: github-changelog
+    name: GitHub Changelog
+    url: "https://github.blog/changelog/feed/"
+    type: rss
+    enabled: true
+    category: 新开源项目
+    lang: en
+    official: true
+
+  - id: huggingface-blog
+    name: Hugging Face Blog
+    url: "https://huggingface.co/blog/feed.xml"
+    type: rss
+    enabled: true
+    category: 新开源项目
+    lang: en
+    official: true
+    notes: "条目很多，写报只抬高信号发版/开源，不要整页复读。"
+
+  # ----- 新奇有趣的产品和 demo -----
+  - id: producthunt
+    name: Product Hunt
+    url: "https://www.producthunt.com/feed"
+    type: atom
+    enabled: true
+    category: 新奇有趣的产品和 demo
+    lang: en
+    official: true
+    notes: "公开 Atom。营销噪音较多，只抬可核验的产品/demo，不要写成官方大厂发版。"
+
+  # ----- 博主动态 / 中文盯梢（公开博客或中文科技媒体，不是 X 抓虫） -----
+  - id: simon-willison
+    name: Simon Willison
+    url: "https://simonwillison.net/atom/everything/"
+    type: atom
+    enabled: true
+    category: 博主动态
+    lang: en
+    official: true
+    notes: "BLOGGERS.md 中 P1 账号 simonw 的官方博客，无 X API 时的替代信源之一。"
+
+  - id: sspai
+    name: 少数派
+    url: "https://sspai.com/feed"
+    type: rss
+    enabled: true
+    category: 中文实测/盯梢
+    lang: zh
+    official: true
+
+  - id: solidot
+    name: Solidot
+    url: "https://www.solidot.org/index.rss"
+    type: rss
+    enabled: true
+    category: 中文实测/盯梢
+    lang: zh
+    official: true
+    notes: "科学/杂讯都有，只抬科技硬料。"
+
+  - id: geekpark
+    name: 极客公园
+    url: "https://www.geekpark.net/rss"
+    type: rss
+    enabled: true
+    category: 中文实测/盯梢
+    lang: zh
+    official: true
+
+  - id: ifanr
+    name: 爱范儿
+    url: "https://www.ifanr.com/feed"
+    type: rss
+    enabled: true
+    category: 中文实测/盯梢
+    lang: zh
+    official: true
+
+  - id: landian
+    name: 蓝点网
+    url: "https://www.landiannews.com/feed"
+    type: rss
+    enabled: true
+    category: 中文实测/盯梢
+    lang: zh
+    official: true
+    notes: "验证时会重定向到 landian.news/feed，内容可读。"
+
+# 验证时不可用、无官方 feed、或默认不启用的备注。不要靠非官方抓虫或登录墙绕过。
+notes_disabled:
+  - id: anthropic-news
+    name: Anthropic News
+    enabled: false
+    reason: "2026-11-27 验证：/rss.xml、/news/rss.xml、/feed.xml、/engineering/rss.xml 均为 404；官网新闻页无公开 RSS。有 X API 时可盯 AnthropicAI / ClaudeDevs / claudeai。媒体转载仍可能出现在 Techmeme、The Verge、NYT 等已启用源。"
+
+  - id: xai-news
+    name: xAI News
+    enabled: false
+    reason: "2026-11-27 验证：x.ai/blog、x.ai/news、x.ai/rss.xml 无可用 RSS/Atom，返回 HTML。有 X API 时可盯官方账号；不要用非官方镜像爬站。"
+
+  - id: cursor-blog
+    name: Cursor Blog / Changelog
+    enabled: false
+    reason: "2026-11-27 验证：cursor.com/blog/rss.xml、changelog/rss、cursor.sh/blog/rss.xml 为 404；changelog 页为 HTML。无官方可读 feed。"
+
+  - id: deepseek-site
+    name: DeepSeek 官网博客
+    enabled: false
+    reason: "官网未见公开 RSS。GitHub deepseek-ai 部分仓库的 releases.atom 可读，但近期条目很少或停在旧版；如需可手工把具体仓库 Atom 加进 sources。"
+
+  - id: moonshot-kimi
+    name: 月之暗面 / Kimi 官网
+    enabled: false
+    reason: "2026-11-27 验证：moonshot.cn、kimi.com、platform.moonshot.cn 无可用官方 RSS。MoonshotAI 若干仓库 releases.atom 为空。"
+
+  - id: zhipu-zai
+    name: 智谱 / Z.ai
+    enabled: false
+    reason: "2026-11-27 验证：zhipuai.cn、bigmodel.cn、z.ai、chatglm.cn 无可用官方 RSS。zai-org/GLM-4 等 releases.atom 为空。"
+
+  - id: tencent-hunyuan
+    name: 腾讯混元 / 腾讯云博客
+    enabled: false
+    reason: "hunyuan.tencent.com 与腾讯云博客 RSS 验证时不可用（HTML 或验证页）。"
+
+  - id: bytedance-seed
+    name: ByteDance Seed
+    enabled: false
+    reason: "seed.bytedance.com RSS 路径返回 HTML，不是 feed。"
+
+  - id: alibaba-cloud-official-blog
+    name: Alibaba Cloud 官网博客
+    enabled: false
+    reason: "alibabacloud.com/blog/feed 与 /blog/rss.xml 验证时落到 not found HTML。已改用官方 Medium 栏目和 Qwen Pages 博客。"
+
+  - id: tesla-blog
+    name: Tesla Blog
+    enabled: false
+    reason: "tesla.com/blog/rss 返回 403，未默认启用。"
+
+  - id: reuters-tech
+    name: Reuters Technology
+    enabled: false
+    reason: "feeds.reuters.com 与 reuters.com/technology/rss 验证时 SSL 失败或 401/403；路透机构 feed 404。小时报样例常引路透，但本程序默认不抓。勿用未授权转载站代替。"
+
+  - id: 36kr
+    name: 36氪
+    enabled: false
+    reason: "36kr.com/feed 验证时返回 HTML，不是 RSS。"
+
+  - id: jiqizhixin
+    name: 机器之心
+    enabled: false
+    reason: "jiqizhixin.com/rss 验证时返回 HTML。"
+
+  - id: ithome
+    name: IT之家
+    url: "https://www.ithome.com/rss/"
+    enabled: false
+    reason: "Feed 本身可读，但默认清单噪音很大（促销、游戏、汽车）。需要时可把 enabled 改为 true 并自行过滤。专题 RSS（/rss/ai.xml 等）验证为 404。"
+
+  - id: wired-general
+    name: WIRED
+    url: "https://www.wired.com/feed/rss"
+    enabled: false
+    reason: "主 feed 可读，但验证当日大量购物/生活内容；AI 分类 feed 404。未默认启用。"
+
+  - id: microsoft-ai-old
+    name: Microsoft AI 旧栏目 feed
+    enabled: false
+    reason: "blogs.microsoft.com/ai/feed/ 返回 410 Gone。请用 blogs.microsoft.com/feed/。"
+
+# 来自 skill/laoli-topic-taste/BLOGGERS.md 的盯梢账号。
+# 只有配置了官方 X API 的 X_BEARER_TOKEN 才会抓取；否则完全跳过。
+# 不含「雨哥类」等无明确 handle 的集合项，也不用第三方 X 抓虫。
+x_accounts:
+  - handle: elonmusk
+    priority: P0
+    lang: en
+    enabled: true
+    category: 大厂动态
+  - handle: mattyp
+    priority: P0
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: RoundtableSpace
+    priority: P0
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: NFT_Chen
+    priority: P0
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: yetone
+    priority: P0
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: lxfater
+    priority: P0
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: dotey
+    priority: P0
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: goan999999
+    priority: P0
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: felixrieseberg
+    priority: P0
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: vista8
+    priority: P0
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: xiaomovps
+    priority: P0
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: finkd
+    priority: P0
+    lang: en
+    enabled: true
+    category: 大厂动态
+  - handle: ClaudeDevs
+    priority: P0
+    lang: en
+    enabled: true
+    category: 大厂动态
+  - handle: claudeai
+    priority: P0
+    lang: en
+    enabled: true
+    category: 大厂动态
+  - handle: AnthropicAI
+    priority: P0
+    lang: en
+    enabled: true
+    category: 大厂动态
+  - handle: OpenAIDevs
+    priority: P0
+    lang: en
+    enabled: true
+    category: 大厂动态
+  - handle: OpenAI
+    priority: P0
+    lang: en
+    enabled: true
+    category: 大厂动态
+  - handle: cursor_ai
+    priority: P1
+    lang: en
+    enabled: true
+    category: 大厂动态
+  - handle: theo
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: levelsio
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: mattpocockuk
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: op7418
+    priority: P1
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: mattjay
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: Techmeme
+    priority: P1
+    lang: en
+    enabled: true
+    category: 今日科技热点
+  - handle: IntCyberDigest
+    priority: P1
+    lang: en
+    enabled: true
+    category: 今日科技热点
+  - handle: 0xlangeai
+    priority: P1
+    lang: en
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: AI_DVD6
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: devhims
+    priority: P0
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: Rainmaker1973
+    priority: P0
+    lang: en
+    enabled: true
+    category: 新奇有趣的产品和 demo
+  - handle: DrJimFan
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: engineers_feed
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: swyx
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: karpathy
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: simonw
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: mattshumer_
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: emollick
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: alexalbert__
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: _akhaliq
+    priority: P1
+    lang: en
+    enabled: true
+    category: 新开源项目
+  - handle: dhh
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: gdb
+    priority: P1
+    lang: en
+    enabled: true
+    category: 大厂动态
+  - handle: drfeifei
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: oran_ge
+    priority: P1
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: cgnot996
+    priority: P2
+    lang: zh
+    enabled: true
+    category: 中文实测/盯梢
+  - handle: troyhunt
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: thegrugq
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: briankrebs
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: SwiftOnSecurity
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: vxunderground
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: schneierblog
+    priority: P1
+    lang: en
+    enabled: true
+    category: 博主动态
+  - handle: business
+    priority: P2
+    lang: en
+    enabled: true
+    category: 今日科技热点

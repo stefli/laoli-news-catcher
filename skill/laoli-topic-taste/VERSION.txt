@@ -1,0 +1,5 @@
+git_sha=b4f31790450e7427f8533c27dc079e93f2920f0f
+git_short=b4f3179
+git_date=2026-11-10 06:18:45 +0800
+source_path=laoli-skills-export/laoli-topic-taste
+repo=https://github.com/stefli/laoli-topic-taste
